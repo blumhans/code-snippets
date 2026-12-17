@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/01 - Without Decorator/">
+    <Project Path="WithoutDecoratorWeb/WithoutDecoratorWeb.csproj" />
+  </Folder>
+  <Folder Name="/02 - With Decorator/">
+    <Project Path="WithDecoratorWeb/WithDecoratorWeb.csproj" />
+  </Folder>
+  <Folder Name="/03 - With Decorator using Scrutor/">
+    <Project Path="WithDecoratorUsingScrutorWeb/WithDecoratorUsingScrutorWeb.csproj" />
+  </Folder>
+  <Folder Name="/04 - Infrastructure/">
+    <Project Path="Data/Data.csproj" />
+  </Folder>
+  <Folder Name="/Properties/">
+    <File Path="Directory.Build.props" />
+  </Folder>
+</Solution>
